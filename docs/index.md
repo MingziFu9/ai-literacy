@@ -11,6 +11,22 @@
     2 学分 · 36 学时 · 第 1 学期 · 8 章 · 19 个体验 · 期末开卷或闭卷（由任课教师定）
 <!-- course:end -->
 
+<!-- showcase:start -->
+## 先玩一玩
+
+<p class="sc-tagline">人人都该懂的 AI：会用、会辨、会防</p>
+
+<div class="showcase" aria-label="精选交互动画">
+<ol class="sc-list">
+<li data-sim="sims/diffusion-noise/main.html" data-video="assets/showcase/diffusion-noise" data-title="扩散：加噪与去噪" data-play="AI 绘画的原理，看画面一点点浮现。"><img src="assets/showcase/diffusion-noise.jpg" alt="扩散：加噪与去噪截图" loading="lazy"><p class="sc-hook">从一片雪花噪声里，一步步“雕”出一幅画</p><p><b>扩散：加噪与去噪</b>　AI 绘画的原理，看画面一点点浮现。</p><p><a href="sims/diffusion-noise/main.html">打开动画</a>　<a class="sc-chap" href="chapters/04-vision-audio/4-2/" title="第 4 章 视听觉醒：机器眼中的光与影">去读第4章 →</a></p></li>
+<li data-sim="sims/deepfake-spot/main.html" data-video="assets/showcase/deepfake-spot" data-title="找破绽：AI 生成图像鉴别" data-play="8 张图逐一判断，再看破绽解析。"><img src="assets/showcase/deepfake-spot.jpg" alt="找破绽：AI 生成图像鉴别截图" loading="lazy"><p class="sc-hook">这张图是拍的，还是 AI 画的？</p><p><b>找破绽：AI 生成图像鉴别</b>　8 张图逐一判断，再看破绽解析。</p><p><a href="sims/deepfake-spot/main.html">打开动画</a>　<a class="sc-chap" href="chapters/04-vision-audio/4-7/" title="第 4 章 视听觉醒：机器眼中的光与影">去读第4章 →</a></p></li>
+<li data-sim="sims/adversarial-example/main.html" data-video="assets/showcase/adversarial-example" data-title="对抗样本" data-play="拖动噪声强度，看模型的信心怎样崩塌。"><img src="assets/showcase/adversarial-example.jpg" alt="对抗样本截图" loading="lazy"><p class="sc-hook">加一点人眼看不出的噪声，AI 就认错了</p><p><b>对抗样本</b>　拖动噪声强度，看模型的信心怎样崩塌。</p><p><a href="sims/adversarial-example/main.html">打开动画</a>　<a class="sc-chap" href="chapters/07-safety/7-2/" title="第 7 章 安全防线：给 AI 装上“刹车”">去读第7章 →</a></p></li>
+<li data-sim="sims/prompt-rewrite/main.html" data-video="assets/showcase/prompt-rewrite" data-title="提示词改写前后" data-play="勾选六个要素，看回答怎样变化。"><img src="assets/showcase/prompt-rewrite.jpg" alt="提示词改写前后截图" loading="lazy"><p class="sc-hook">同一个需求，换个问法，回答好很多</p><p><b>提示词改写前后</b>　勾选六个要素，看回答怎样变化。</p><p><a href="sims/prompt-rewrite/main.html">打开动画</a>　<a class="sc-chap" href="chapters/03-language/3-5/" title="第 3 章 语言智能：与机器对话的艺术">去读第3章 →</a></p></li>
+<li data-sim="sims/moral-machine/main.html" data-video="assets/showcase/moral-machine" data-title="自动驾驶的道德两难" data-play="8 个情境做选择，再看你的偏好。"><img src="assets/showcase/moral-machine.jpg" alt="自动驾驶的道德两难截图" loading="lazy"><p class="sc-hook">刹车失灵的一瞬间，你会怎么选？</p><p><b>自动驾驶的道德两难</b>　8 个情境做选择，再看你的偏好。</p><p><a href="sims/moral-machine/main.html">打开动画</a>　<a class="sc-chap" href="chapters/08-ethics/8-5/" title="第 8 章 伦理边界：人机共存的未来法则">去读第8章 →</a></p></li>
+</ol>
+</div>
+<!-- showcase:end -->
+
 ## 这本书讲什么
 
 今天，几乎每个人的手机里都有大模型：它能陪你聊天、帮你写报告、给你画海报、替你订行程。可它究竟是怎么“想”的？为什么有时一本正经地胡说八道？AI 换脸诈骗怎样防？AI 画的画有没有版权？它会不会抢走我的工作？

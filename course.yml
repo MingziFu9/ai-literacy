@@ -149,3 +149,54 @@ lesson_plan:
   online_ratio: 0.78
   teacher: ""
   school: 广州开放大学
+
+# 首页“先玩一玩”轮播：按轮播顺序写，第 1 个放画面最震撼的。sim 是 docs/sims/ 下的目录名，hook 是一句问句，play 是一句玩法；
+# steps 是录短视频时自动做的操作（写法见 编写规范.md“首页轮播”）。改完运行 python tools/showcase.py record 重录视频。
+showcase_tagline: "人人都该懂的 AI：会用、会辨、会防"
+showcase:
+  - sim: diffusion-noise
+    hook: "从一片雪花噪声里，一步步“雕”出一幅画"
+    play: "AI 绘画的原理，看画面一点点浮现。"
+    steps:
+      - ["slide", "#t", 50, {"sec": 2.2, "hold": 0.8}]
+      - ["slide", "#t", 20, {"hold": 0.6}]
+      - ["poster"]
+      - ["click", "从雪花开始去噪", {"hold": 4}]
+  - sim: deepfake-spot
+    hook: "这张图是拍的，还是 AI 画的？"
+    play: "8 张图逐一判断，再看破绽解析。"
+    vw: 860
+    steps:
+      - ["click", "AI 生成", {"hold": 1.2}]
+      - ["click", "看解析", {"hold": 1.4}]
+      - ["poster"]
+      - ["click", "下一张", {"hold": 0.6}]
+      - ["click", "真实拍摄", {"hold": 1.2}]
+  - sim: adversarial-example
+    hook: "加一点人眼看不出的噪声，AI 就认错了"
+    play: "拖动噪声强度，看模型的信心怎样崩塌。"
+    vw: 900
+    steps:
+      - ["slide", "#eps", 0.1, {"sec": 1.6, "hold": 1.2}]
+      - ["poster"]
+      - ["click", "随机噪声", {"hold": 1}]
+      - ["slide", "#eps", 0.15, {"hold": 1}]
+  - sim: prompt-rewrite
+    hook: "同一个需求，换个问法，回答好很多"
+    play: "勾选六个要素，看回答怎样变化。"
+    vw: 860
+    steps:
+      - ["click", "全部取消（小白写法）", {"hold": 1.2}]
+      - ["click", "全部勾选", {"hold": 1.4}]
+      - ["poster"]
+      - ["click", "催款邮件（教材案例）", {"hold": 1.2}]
+  - sim: moral-machine
+    hook: "刹车失灵的一瞬间，你会怎么选？"
+    play: "8 个情境做选择，再看你的偏好。"
+    vw: 800
+    steps:
+      - ["click", {"text": "A. 继续直行"}, {"hold": 1}]
+      - ["click", {"sel": "text=/^B\\./"}, {"hold": 1}]
+      - ["click", {"sel": "text=/^A\\./"}, {"hold": 1}]
+      - ["poster"]
+      - ["click", {"sel": "text=/^B\\./"}, {"hold": 1}]
