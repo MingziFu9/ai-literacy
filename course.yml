@@ -21,6 +21,9 @@ lab_word: 体验
 frontier_title: 前沿视窗
 certificates: []
 series: 全校通识课网络教材
+slides:
+  family: 基础
+  case: 生活、学习和工作中的 AI
 
 chapters:
   - dir: 01-ai-intro
