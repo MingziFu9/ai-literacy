@@ -1774,7 +1774,8 @@ class Deck:
         icon(s, "player-play", x + 42, y + h - 78, 36, "FFFFFF")
         pill = rr(s, x + w - 104, y + h - 46, 92, 34, "1F2933", radius=17)
         txt(s, x + w - 104, y + h - 46, 92, 34, e.get("duration", ""), 18, "FFFFFF", True, align="c", anchor="m")
-        where = f"网页教材第 {e['chapter']} 章 · {e['section']} {e.get('section_title', '')} 末尾"
+        st = e.get('section_title', '')
+        where = f"网页教材第 {e['chapter']} 章 · {e['section']} {st if len(st) <= 10 else ''} 末尾".replace("  ", " ")
         txt(s, x, 520, w, 28, f"微课 {e['id']} · {where}", 16, MUTED)
         txt(s, x, 550, w, 24, "点击封面播放（需联网）；视频片头片尾标有 AI 生成", 14, MUTED)
         # 右侧
