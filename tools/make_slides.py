@@ -848,7 +848,12 @@ class Deck:
         txt(s, 64, 200, 460, 40, f"第 {h['num']} 章", 30, "FFFFFF")
         tw = text_width(h["title"])
         size = 52 if tw <= 6 else min(52, 430 / FS / (tw / 2)) if tw <= 14 else 38
-        txt(s, 64, 250, 460, 200, h["title"], size, "FFFFFF", True, spacing=1.1)
+        ttl = h["title"]
+        if "：" in ttl and tw > 10:  # 长标题在冒号后换行，避免从词中间断开
+            a, b = ttl.split("：", 1)
+            ttl = a + "：\n" + b
+            size = min(52, 430 / FS / max(text_width(a) + 1, text_width(b))) if max(text_width(a) + 1, text_width(b)) <= 14 else 38
+        txt(s, 64, 250, 460, 200, ttl, size, "FFFFFF", True, spacing=1.1)
         info = f"理论 {h['theory']} 学时" + (f" · 实验 {h['lab']} 学时" if h.get("lab") else "")
         txt(s, 64, 470, 460, 30, info, 18, "FFFFFF")
         if self.logo.exists():
