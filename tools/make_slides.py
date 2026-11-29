@@ -1806,7 +1806,7 @@ class Deck:
     def ideology_for_section(self, sec):
         """离开小节 sec 时，补上锚在这一节末尾、底稿里又没有手动放的微课"""
         for e in self.ideology:
-            if e["id"] not in self.ideology_done and e["id"] not in self.ideology_manual and str(e["section"]) == sec:
+            if e["id"] not in self.ideology_done and e["id"] not in self.ideology_manual and (str(e["section"]) == sec or str(e["section"]).startswith(sec + ".")):
                 self.ideology_slide(e)
                 self.total += video_minutes(e.get("duration")) + 2
 
