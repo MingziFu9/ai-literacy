@@ -4,7 +4,7 @@
 - id: T1
   title: 视频里明明是他，怎么会是假的？
   tool: 找反例
-  duration: '4:04'
+  duration: '2:15'
   summary: 视频里“好友”的脸和声音都是真的，钱却被骗走了：眼见不一定为实。
   chapter: 4
   section: 4.7.1
@@ -14,7 +14,7 @@
 - id: T2
   title: AI 帮我读完了合同，我还用读吗？
   tool: AI 起草、我来验证
-  duration: '4:13'
+  duration: '2:11'
   summary: AI 读合同漏掉了押金条款，关键文件要自己核对原文。
   chapter: 3
   section: 3.7.1
@@ -24,7 +24,7 @@
 - id: T3
   title: 机器人说错了话，责任算谁的？
   tool: AI 起草、我来验证（进阶）
-  duration: '4:40'
+  duration: '2:31'
   summary: 航空公司的聊天机器人说错了政策，责任由谁承担？AI 的回答要有人把关。
   chapter: 5
   section: 5.1.2
@@ -34,8 +34,8 @@
 - id: T4
   title: 把这份名单发给 AI，要先问谁？
   tool: 授权与知情
-  duration: '4:38'
-  summary: 把含顾客信息的表格交给 AI 之前，先问清楚：信息主人同意了吗？
+  duration: '2:15'
+  summary: 三星工程师把源代码贴进聊天机器人，机密离开了公司：交出资料前先问这东西是谁的。
   chapter: 7
   section: 7.3.1
   section_title: 记忆与遗忘：隐私的新挑战
@@ -44,8 +44,8 @@
 - id: T5
   title: 这个按钮，张奶奶找得到吗？
   tool: 换位思考
-  duration: '4:40'
-  summary: 只能扫码上车的设计把老人挡在门外，设计时换位到最不方便的人。
+  duration: '2:11'
+  summary: 张奶奶在手机上预约看病，五步卡住三步：设计时换位到最不方便的人。
   chapter: 8
   section: 8.6.2
   section_title: 设计工作坊：为独居老人设计“适老 AI”
